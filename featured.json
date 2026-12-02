@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-05T20:32:26Z",
+  "updatedAt": "2026-12-02T08:55:26Z",
   "papers": [
     {
       "doi": "10.1001/jamaoncol.2026.2054",
@@ -17,6 +17,15 @@
       "pinnedAt": "2026-11-05",
       "days": 14,
       "label": "Editor's choice"
+    },
+    {
+      "doi": "10.1016/S1474-4422(26)00360-1",
+      "pinnedAt": "2026-12-02",
+      "days": 14,
+      "tags": [
+        "Neurotrauma",
+        "Interventional Neuroradiology & Stroke"
+      ]
     }
   ]
 }

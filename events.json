@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-22T23:13:43.657Z",
+  "updatedAt": "2026-12-06T23:07:47.667Z",
   "events": [
     {
       "id": "wfns-2027-world-congress",
@@ -7163,6 +7163,20 @@
       "sourceCategory": "Course company",
       "sourceWebsite": "https://fenneurosurgery.com/",
       "notes": "Also called the 11th Far East Neurosurgical Live Microsurgery Course. 3 Jul bypass hands-on seminar (optional, extra fee), 4 Jul lectures, 5–8 Jul live surgery and case reviews. Course fee JPY 220,000, max 120 participants."
+    },
+    {
+      "id": "ucsc-gemelli-master-craniocervical-junction-2026-27",
+      "name": "Second Level University Master in Surgical Approaches to the Craniocervical Junction (Cadaver Lab on Complex Spinal Surgery) 2026/27",
+      "eventType": "Course-Workshop",
+      "startDate": "2027-01-14",
+      "endDate": "2027-06-10",
+      "country": "Italy",
+      "subspecialty": "Spine surgery, Skull base surgery",
+      "location": "Online (weekly webinars, in English) + cadaver lab, Fondazione Policlinico Universitario A. Gemelli IRCCS, Rome",
+      "sourceName": "Policlinico Universitario Agostino Gemelli IRCCS (Rome)",
+      "sourceCategory": "Hospital",
+      "sourceWebsite": "https://www.unicatt.it/corsi/master-universitari/roma/approcci-chirurgici-alla-cerniera-craniocervicale.html",
+      "notes": "Academic year 2026/27: weekly webinars starting January 2027, with further dates throughout the year. Università Cattolica del Sacro Cuore, Faculty of Medicine and Surgery. Chair: Prof. Massimiliano Visocchi; co-chair: Onur Yaman. Under the patronage of WFNS and EANS (EANS Global Humanitarian Committee, WFNS Craniovertebral Junction Committee), SINch and CVJ Spine Society. One academic year, 60 credits. For medical graduates, residents and specialists. Fee €2,500; free scholarships for applicants from low and lower-middle income countries. Application deadline: 31 December 2026. Contacts: mvisocchi@hotmail.com, silvia.zvablibertucci@unicatt.it."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T10:53:54.250Z",
+  "updatedAt": "2026-12-12T11:03:39.847Z",
   "events": [
     {
       "id": "wfns-2027-world-congress",
@@ -3078,6 +3078,7 @@
       "eventType": "Conference",
       "startDate": "2027-04-03",
       "endDate": "2027-04-03",
+      "abstractDeadline": "2027-02-18",
       "country": "Japan",
       "subspecialty": null,
       "location": "Kanazawa Art Hall, Kanazawa, Japan",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:56:00Z",
+  "updatedAt": "2026-12-12T20:53:00Z",
   "papers": [
     {
       "doi": "10.1001/jamaoncol.2026.2054",
@@ -26,6 +26,16 @@
       "tags": [
         "Neurotrauma",
         "Interventional Neuroradiology & Stroke"
+      ]
+    },
+    {
+      "doi": "10.1093/neuonc/noag293",
+      "pinnedAt": "2026-12-12",
+      "days": 14,
+      "label": "Editor's choice",
+      "tags": [
+        "Pediatric neurosurgery",
+        "Neuro-oncology"
       ]
     }
   ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T11:03:39.847Z",
+  "updatedAt": "2026-12-12T20:56:59.788Z",
   "events": [
     {
       "id": "wfns-2027-world-congress",
@@ -7212,6 +7212,20 @@
       "sourceCategory": "Hospital",
       "sourceWebsite": "https://www.unicatt.it/corsi/master-universitari/roma/approcci-chirurgici-alla-cerniera-craniocervicale.html",
       "notes": "Academic year 2026/27: weekly webinars starting January 2027, with further dates throughout the year. Università Cattolica del Sacro Cuore, Faculty of Medicine and Surgery. Chair: Prof. Massimiliano Visocchi; co-chair: Onur Yaman. Under the patronage of WFNS and EANS (EANS Global Humanitarian Committee, WFNS Craniovertebral Junction Committee), SINch and CVJ Spine Society. One academic year, 60 credits. For medical graduates, residents and specialists. Fee €2,500; free scholarships for applicants from low and lower-middle income countries. Application deadline: 31 December 2026. Contacts: mvisocchi@hotmail.com, silvia.zvablibertucci@unicatt.it."
+    },
+    {
+      "id": "uk-essen-endoscopic-skull-base-course-2027",
+      "name": "15th Interdisciplinary Endoscopic Skull Base Surgery Course",
+      "eventType": "Cadaver-dissection lab",
+      "startDate": "2027-02-15",
+      "endDate": "2027-02-17",
+      "country": "Germany",
+      "subspecialty": "Skull base surgery",
+      "location": "Essen, Germany (University Hospital Essen, Institute of Anatomy, Institutsgruppe I (IG-I), Virchowstr. 171, 45147 Essen)",
+      "sourceName": "University Hospital Essen",
+      "sourceCategory": "Hospital",
+      "sourceWebsite": "https://hno.uk-essen.de/interdisciplinary-endoscopic-skull-base-surgery-course/",
+      "notes": "More than 15 hours of hands-on training on cadavers. Course directors: Prof. Dr. S. Lang, Prof. Dr. S. Mattheis (Department of Otorhinolaryngology, Head and Neck Surgery, University Hospital Essen); in cooperation with the Institute of Anatomy, Prof. Dr. med. Gunther Wennemuth. Fee: €1,490 (full course), €1,090 (residents)."
     }
   ]
 }

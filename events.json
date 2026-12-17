@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T22:27:20.608Z",
+  "updatedAt": "2026-12-17T18:54:09.086Z",
   "events": [
     {
       "id": "wfns-2027-world-congress",
@@ -7366,6 +7366,20 @@
       "sourceCategory": "Teaching hospital",
       "sourceWebsite": "https://anatomylab.neuromed.it/corsi-ed-eventi/",
       "notes": "Original title: 7° Corso di tecniche base per specializzandi (I-II anno). Aimed at 1st- and 2nd-year neurosurgery residents. Contact: anatomylab@neuromed.it."
+    },
+    {
+      "id": "unife-neurosurgical-basics-9-2027",
+      "name": "Neurosurgical Basics – 9th edition (Neurosurgical basics – 9° edizione)",
+      "eventType": "Course-Workshop",
+      "startDate": "2027-01-14",
+      "endDate": "2027-01-15",
+      "country": "Italy",
+      "subspecialty": null,
+      "location": "Cona (Ferrara), Italy (Aula Simulazioni, nuovo Polo Didattico, Ospedale Sant’Anna, Via A. Moro 8, 44124 Cona (FE))",
+      "sourceName": "Italian Society of Neurosurgery (SINch)",
+      "sourceCategory": "National",
+      "sourceWebsite": "https://sinch.it/eventi/neurosurgical-basics-9th-ed/",
+      "notes": "Original title: Neurosurgical basics – 9° edizione. Simulation course on basic neurosurgical training for residents. Organised by the University of Ferrara, Department of Translational Medicine (Dipartimento di Medicina Traslazionale e per la Romagna), with SINch. Limited to 20 participants per day."
     }
   ]
 }

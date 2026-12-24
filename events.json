@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T18:54:09.086Z",
+  "updatedAt": "2026-12-24T13:25:18.610Z",
   "events": [
     {
       "id": "wfns-2027-world-congress",
@@ -1536,14 +1536,14 @@
       "eventType": "Conference",
       "startDate": "2027-05-23",
       "endDate": "2027-05-26",
-      "abstractDeadline": "2026-12-15",
+      "abstractDeadline": "2027-01-05",
       "country": "Austria",
       "subspecialty": "Pediatric neurosurgery",
       "location": "Hotel Savoyen, Vienna, Austria",
       "sourceName": "European Society for Pediatric Neurosurgery (ESPN)",
       "sourceCategory": "International",
       "sourceWebsite": "https://espncongress.org",
-      "notes": "Biennial congress; 60th anniversary: the society returns to Vienna, where the first ESPN congress was held in 1967. Organised by ESPN; congress secretariat Erasmus Conferences and Events S.A. Venue: Hotel Savoyen, Rennweg 16, Vienna (3rd district). Abstract submission deadline 15 December 2026; notification of acceptance 15 January 2027; early-bird registration until 7 February 2027. Pre-congress courses on Sunday 23 May 2027, 08:00–16:00, at AKH Wien / MedUni Wien (Währinger Gürtel 18–20, 1090 Vienna): four full-day hands-on courses (lectures in the morning, practical training in the afternoon) — 1. Pediatric Epilepsy Surgery (hands-on brain dissection); 2. Craniosynostosis Workshop (endoscopic craniotomies on UpSurgeon models); 3. Intraoperative Neuromonitoring (exercises on models); 4. Endoscopic Surgery in Infants (endoscopy on UpSurgeon models). Registration to the congress is required. Programme: https://espncongress.org/precongress-courses-programme/"
+      "notes": "Biennial congress; 60th anniversary: the society returns to Vienna, where the first ESPN congress was held in 1967. Organised by ESPN; congress secretariat Erasmus Conferences and Events S.A. Venue: Hotel Savoyen, Rennweg 16, Vienna (3rd district). Abstract submission deadline extended to 5 January 2027, 23:59 (UTC/GMT+2); notification of acceptance 15 January 2027; early-bird registration until 7 February 2027. Pre-congress courses on Sunday 23 May 2027, 08:00–16:00, at AKH Wien / MedUni Wien (Währinger Gürtel 18–20, 1090 Vienna): four full-day hands-on courses (lectures in the morning, practical training in the afternoon) — 1. Pediatric Epilepsy Surgery (hands-on brain dissection); 2. Craniosynostosis Workshop (endoscopic craniotomies on UpSurgeon models); 3. Intraoperative Neuromonitoring (exercises on models); 4. Endoscopic Surgery in Infants (endoscopy on UpSurgeon models). Registration to the congress is required. Programme: https://espncongress.org/precongress-courses-programme/"
     },
     {
       "id": "friends-16th-skull-base-dissection-course-2026",

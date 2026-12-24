@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T13:25:18.610Z",
+  "updatedAt": "2026-12-24T13:35:21.962Z",
   "events": [
     {
       "id": "wfns-2027-world-congress",
@@ -3244,7 +3244,7 @@
       "sourceName": "National Hospital for Neurology & Neurosurgery, Queen Square (UCLH)",
       "sourceCategory": "Hospital",
       "sourceWebsite": "https://www.qsneurosurgerycourse.com/",
-      "notes": "5 days of lectures and mock FRCS vivas, hybrid format; for neurosurgical trainees and fellows (FRCS exam preparation). Listed on the SBNS events page."
+      "notes": "5 days of lectures and mock FRCS vivas, hybrid format; for neurosurgical trainees and fellows (FRCS exam preparation). Listed on the SBNS events page. Early-bird rates until 31 March 2027. Keynote speaker: Dr George K. Bovis (Chicago). Attend in person or online. Booking: qsneurosurgerycourse.com."
     },
     {
       "id": "zurich-microsurgery-course-4-2027",
@@ -3332,6 +3332,21 @@
       "sourceCategory": "National",
       "sourceWebsite": "https://nsa.org.au/2027",
       "notes": "Neurosurgical Society of Australasia annual meeting. Keynote speakers include Aaron Dumont."
+    },
+    {
+      "id": "hydrocephalus-world-congress-2027",
+      "name": "Hydrocephalus 2027 World Congress (Hydrocephalus Society)",
+      "eventType": "Conference",
+      "startDate": "2027-08-27",
+      "endDate": "2027-08-30",
+      "abstractDeadline": "2027-04-09",
+      "country": "United States",
+      "subspecialty": "Hydrocephalus",
+      "location": "Johns Hopkins Hospital, Edward D. Miller Research Building, Baltimore, MD, USA",
+      "sourceName": "Hydrocephalus Society (International Society for Hydrocephalus and Cerebrospinal Fluid Disorders, ISHCSF)",
+      "sourceCategory": "International",
+      "sourceWebsite": "https://www.hydrocephalus-meeting.com",
+      "notes": "Annual World Congress of the Hydrocephalus Society, covering hydrocephalus and CSF disorders in children and adults. Call for abstracts open, deadline 9 April 2027."
     },
     {
       "id": "jns-chubu-branch-112-2027",

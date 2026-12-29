@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T13:35:21.962Z",
+  "updatedAt": "2026-12-29T00:55:19.190Z",
   "events": [
     {
       "id": "wfns-2027-world-congress",
@@ -66,6 +66,7 @@
       "subspecialty": "Skull base surgery",
       "location": "Chicago, USA",
       "sourceName": "World Federation of Neurosurgical Societies (WFNS)",
+      "organiser": "Northwestern Memorial Hospital",
       "sourceCategory": "International",
       "sourceWebsite": "https://wfns.org/events/14"
     },
@@ -144,6 +145,7 @@
       "subspecialty": null,
       "location": "St. Gallen, Switzerland (Olma Messen)",
       "sourceName": "European Association of Neurosurgical Societies (EANS)",
+      "organiser": "Swiss Society of Neurosurgery (SGNC/SSNC)",
       "sourceCategory": "International",
       "sourceWebsite": "https://www.eans.org/events/event_list.asp",
       "notes": "Also listed independently by the Swiss Society of Neurosurgery (SGNC/SSNC) — same physical event, not a separate one."
@@ -199,6 +201,7 @@
       "subspecialty": "Functional/movement disorders",
       "location": "Mumbai, India",
       "sourceName": "World Society for Stereotactic and Functional Neurosurgery (WSSFN)",
+      "organiser": "Asian Australasian Society for Stereotactic and Functional Neurosurgery (AASSFN)",
       "sourceCategory": "International",
       "sourceWebsite": "https://www.wssfn.org/meetings/agenda/",
       "notes": "Named as on the WSSFN meeting page (2026-10-31); listed here earlier as \"WSSFN Interim Meeting\". It also hosts the 6th meeting of The Neuromodulation Society (TNS). Organizing chairman: Dr. Paresh Doshi."
@@ -213,6 +216,7 @@
       "subspecialty": "Interventional Neuroradiology & Stroke",
       "location": "Val d'Isère, France",
       "sourceName": "World Federation of Interventional and Therapeutic Neuroradiology (WFITN)",
+      "organiser": "ABC-WIN Seminar",
       "sourceCategory": "International",
       "sourceWebsite": "https://www.wfitn.org/upcoming-events"
     },
@@ -240,6 +244,7 @@
       "subspecialty": "Vascular neurosurgery",
       "location": "Auditório Camila Bueno, São Paulo, Brazil",
       "sourceName": "Brazilian Society of Neurosurgery (SBN)",
+      "organiser": "Hospital Israelita Albert Einstein (São Paulo)",
       "sourceCategory": "National",
       "sourceWebsite": "https://www.portalsbn.org/agenda-de-eventos"
     },
@@ -656,6 +661,7 @@
       "subspecialty": "Skull base surgery, Vascular neurosurgery",
       "location": "Complejo Asistencial Universitario de León, León, Spain",
       "sourceName": "Chilean Society of Neurosurgery",
+      "organiser": "Complejo Asistencial Universitario de León",
       "sourceCategory": "National",
       "sourceWebsite": "https://neurocirugiachile.org/eventos",
       "notes": "Corrected 2026-11-07 (events sweep): the course takes place in León, Spain, not Chile, per the official poster on senec.es (https://senec.es/images/site/eventos/2026/2026CartelCraneo.pdf). Organised by the Neurosurgery Department of the Complejo Asistencial Universitario de León; international speakers Álvaro Campero and Matías Baldoncini. Fee €1,800 (meals, course dinner, theory, practical sessions and materials). Registration: secretariatecnica@secretariatecnica.es (technical secretariat MENYCEP). Also listed on the SENEC events page."
@@ -871,6 +877,7 @@
       "subspecialty": "Spine surgery",
       "location": "ICC Wales, Newport",
       "sourceName": "British Association of Spinal Surgeons (BASS)",
+      "organiser": "United Kingdom Spine Societies Board (UKSSB)",
       "sourceCategory": "Subspecialty",
       "sourceWebsite": "https://britspine.com",
       "notes": "Combined multi-society UK spine meeting including BASS."
@@ -1366,6 +1373,7 @@
       "subspecialty": "Skull base surgery, Neuroendoscopy",
       "location": "New Delhi, India",
       "sourceName": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "organiser": "AIIMS Cadaveric Surgical Skill Training (ACSST)",
       "sourceCategory": "Hospital",
       "sourceWebsite": "https://www.aiims.edu/"
     },
@@ -1379,6 +1387,7 @@
       "subspecialty": null,
       "location": "New Delhi, India",
       "sourceName": "All India Institute of Medical Sciences (AIIMS), New Delhi",
+      "organiser": "AIIMS Cadaveric Surgical Skill Training (ACSST)",
       "sourceCategory": "Hospital",
       "sourceWebsite": "https://www.acsst.in/Upcoming/UpcomingEvent",
       "notes": "General neuroanatomy training, not subspecialty-specific."
@@ -1555,6 +1564,7 @@
       "subspecialty": "Skull base surgery",
       "location": "ICLO Teaching and Research Center, Verona, Italy",
       "sourceName": "Neurosurgery Unit, San Filippo Neri Hospital (Rome) – Prof. L. Mastronardi",
+      "organiser": "International Association FRIENDS",
       "sourceCategory": "Course company",
       "sourceWebsite": "https://www.iclo.eu/corsi/sixteenth-international-skull-base-dissection-course/",
       "notes": "Hands-on micro-neurosurgery dissection course (cadaver lab) organised by the International Association FRIENDS (Fronting Research & International Education in Neurosurgery Development and Sophistication) at ICLO, with an international faculty. Scientific lead: Luciano Mastronardi (Executive President of FRIENDS). Theme of this edition: advanced skull base approaches. Dates 7–9 October 2026, as announced by Prof. Mastronardi on https://www.neurologiachirurgica.it/chirurgia-della-base-del-cranio/advanced-skullbase-dissection/ (the ICLO page gives 3 days from 7 October). The FRIENDS dissection courses are part of the WFNS educational programme. In English, no ECM credits. Fee €2,150 VAT included (15% reduction for EANS members, max 3 places: €1,800), including 3 hotel nights (6, 7 and 8 October), 2 dinners, catering, material, one specimen for every two attendees, certificate and insurance. Read from the ICLO course page on 2026-10-01, which showed registration open."
@@ -1764,6 +1774,7 @@
       "subspecialty": "Epilepsy surgery",
       "location": "Laboratory of Anatomy, Faculté de médecine Lyon Est, Université Claude Bernard Lyon 1, 8 avenue Rockefeller, Lyon, France",
       "sourceName": "World Society for Stereotactic and Functional Neurosurgery (WSSFN)",
+      "organiser": "European Society for Stereotactic and Functional Neurosurgery (ESSFN)",
       "sourceCategory": "International",
       "sourceWebsite": "https://www.wssfn.org/essfn-hands-on-course-epilepsy/",
       "notes": "ESSFN hands-on course listed by WSSFN (the page does not say whether cadavers are used). Local host: Prof. Patrick Mertens. Contact: WSSFN secretariat, wssfnsecretary@mcocongres.com. The page's \"Website\" button points to a different ESSFN course, so the WSSFN page is the link used here."
@@ -1806,6 +1817,7 @@
       "subspecialty": "Neurotrauma",
       "location": "AIIMS, New Delhi, India",
       "sourceName": "Neurological Society of India (NSI)",
+      "organiser": "Neurotrauma Society of India",
       "sourceCategory": "National",
       "sourceWebsite": "https://neurosocietyindia.com/neurotrauma-2027/",
       "notes": "Annual conference of the Neurotrauma Society of India, announced on the NSI website. Chairman: Prof. P. S. Chandra. Organizing secretary: Prof. Deepak Agrawal. Contact: info@neurotrauma2027.in"
@@ -1833,6 +1845,7 @@
       "subspecialty": "Hydrocephalus",
       "location": "Edinburgh, UK",
       "sourceName": "Society of British Neurological Surgeons (SBNS)",
+      "organiser": "CSF Group",
       "sourceCategory": "National",
       "sourceWebsite": "https://www.sbns.org.uk/event-calendar/uk-csf-group-meeting-2026.html",
       "notes": "Official meeting of the SBNS Hydrocephalus Section."
@@ -1985,6 +1998,7 @@
       "subspecialty": "Vascular neurosurgery",
       "location": "Queen Square Simulation Centre, London, UK",
       "sourceName": "Society of British Neurological Surgeons (SBNS)",
+      "organiser": "Queen Square Simulation Centre (London)",
       "sourceCategory": "National",
       "sourceWebsite": "https://www.qssimulationcentre.com/coursecal/vascular-neurosurgery-course-2",
       "notes": "Organized by the Queen Square Simulation Centre (listed on the SBNS event calendar). Two-day course with talks and practical stations on virtual reality and high-fidelity surgical models (aneurysm clipping, cranial access, microvascular anastomosis); cadavers not mentioned. Course director: Pedro Castanho; course leads: James Samarasekara, Rosa Sun. Fees: £250 external, £100 internal NHNN, £10 lectures only (NHNN staff)."
@@ -1999,6 +2013,7 @@
       "subspecialty": "Vascular neurosurgery",
       "location": "Darlington, UK",
       "sourceName": "Society of British Neurological Surgeons (SBNS)",
+      "organiser": "British Neurovascular Group (BNVG)",
       "sourceCategory": "National",
       "sourceWebsite": "https://www.sbns.org.uk/event-calendar/the-british-neurovascular-group-meeting-2027.html",
       "notes": "Meeting of the British Neurovascular Group, a specialist group of the SBNS. Registration: https://uk.aesculap-academy.com/eventdetails/500512/500515"
@@ -2013,6 +2028,7 @@
       "subspecialty": null,
       "location": "Royal College of Surgeons of Edinburgh, Nicolson Street, Edinburgh, UK",
       "sourceName": "Society of British Neurological Surgeons (SBNS)",
+      "organiser": "Royal College of Surgeons of Edinburgh (RCSEd)",
       "sourceCategory": "National",
       "sourceWebsite": "https://services.rcsed.ac.uk/events-courses/neuroradiology-workshop-for-neurosurgeons",
       "notes": "Organized by the Royal College of Surgeons of Edinburgh (listed on the SBNS event calendar). Computer-based, case-based neuroradiology workshop for neurosurgical trainees (ST1–ST6); 12 CPD hours. The RCSEd page lists 10 November and describes a 2-day course. Fee: £500 (£450 members/fellows; the page also says \"from £428\")."
@@ -2027,6 +2043,7 @@
       "subspecialty": "Functional/movement disorders",
       "location": "Edinburgh International Conference Centre, 150 Morrison St, Edinburgh, UK",
       "sourceName": "Society of British Neurological Surgeons (SBNS)",
+      "organiser": "Neuromodulation Society of the UK & Ireland (NSUKI)",
       "sourceCategory": "National",
       "sourceWebsite": "https://www.nsukiasm.com/",
       "notes": "Annual Scientific Meeting of the Neuromodulation Society of the UK & Ireland (NSUKI), a chapter of the International Neuromodulation Society, jointly with the Nordic Neuromodulation Society (listed on the SBNS event calendar). Fees from 15 Sep 2026: physician members £450, non-members £550, fellows/registrars/trainees £350."
@@ -2055,6 +2072,7 @@
       "subspecialty": null,
       "location": "Best Western Hotel Schlossmühle, Quedlinburg, Germany",
       "sourceName": "German Society of Neurosurgery (DGNC)",
+      "organiser": "Neurochirurgische Akademie (NCA)",
       "sourceCategory": "National",
       "sourceWebsite": "https://www.nc-akademie.de/index.php?id=3547",
       "notes": "Continuing-education meeting of the Neurochirurgische Akademie (NCA), under the patronage of the DGNC and the BDNC (listed as \"DGNC-unterstützt\" on the DGNC calendar). Fee not stated."
@@ -2084,6 +2102,7 @@
       "subspecialty": null,
       "location": "Faculdade de Medicina de Ribeirão Preto (4 Mar) and Hotel Mont Blanc Premium (5 Mar), Ribeirão Preto (SP), Brazil",
       "sourceName": "Brazilian Society of Neurosurgery (SBN)",
+      "organiser": "Hospital das Clínicas da FMRP-USP (Ribeirão Preto)",
       "sourceCategory": "National",
       "sourceWebsite": "https://enecrp.com.br/",
       "notes": "Organized by the Division of Neurosurgery of HCFMRP-USP (70th anniversary); organizing committee: R. Santos de Oliveira, M. Volpon Santos, B. O. Colli, V. Marques Carneiro. Listed by SBN as \"Evento com apoio da SBN\". Fee not stated."
@@ -2463,6 +2482,7 @@
       "subspecialty": "Spine surgery, Neuro-oncology",
       "location": "Hilton Dresden, An der Frauenkirche 5, 01067 Dresden, Germany",
       "sourceName": "Spine Society of Europe (EUROSPINE)",
+      "organiser": "University Hospital Carl Gustav Carus Dresden",
       "sourceCategory": "International",
       "sourceWebsite": "https://spine-tumor.com/",
       "notes": "Organiser: University Centre for Orthopaedics, Traumatology & Plastic Surgery, University Hospital Carl Gustav Carus Dresden (chairs Klaus-Dieter Schaser, Alexander C. Disch); listed on the EUROSPINE and DGNC calendars. Theme: primary bone tumours of the spine. Language English. Abstract deadline (22 Oct 2026) has passed."
@@ -2477,6 +2497,7 @@
       "subspecialty": "Hydrocephalus",
       "location": "Centro Congressi Molini Marzoli, Via Molino 2, 21052 Busto Arsizio (VA), Italy",
       "sourceName": "Italian Society of Neurosurgery (SINch)",
+      "organiser": "AISAP",
       "sourceCategory": "National",
       "sourceWebsite": "https://www.aisap.it/event/convegno-aisap-busto-arsizio-varese/",
       "notes": "Original title: 18° Convegno Nazionale AISAP – Oltre i paradigmi storici: aggiornamenti e raccomandazioni sui disturbi della dinamica liquorale. Topics: spontaneous intracranial hypotension (SIH) and idiopathic intracranial hypertension (IIH). Scientific committee: Davide Boeris, Elisa Ciceri, Roberto De Simone, Simona Pantalone, Giuseppe Talamonti. Free registration. Listed on the SINch calendar."
@@ -2491,6 +2512,7 @@
       "subspecialty": null,
       "location": "Online",
       "sourceName": "European Association of Neurosurgical Societies (EANS)",
+      "organiser": "Neurocourses",
       "sourceCategory": "International",
       "sourceWebsite": "https://www.neurocourses.com/attendance-courses/neuroanatomy-video-dissection-course-2-day/",
       "notes": "Organiser: Neurocourses (course director Dr Paul Johns, consultant neuropathologist); listed on the EANS community calendar. Live on Zoom, 10:00–16:00 GMT. Video demonstrations of human brain dissection incl. white matter tracts, with MRI correlation. Fee £395."
@@ -2519,6 +2541,7 @@
       "subspecialty": null,
       "location": "The Langham, Melbourne, VIC 3000, Australia",
       "sourceName": "Neurosurgical Society of Australasia (NSA)",
+      "organiser": "Royal Melbourne Hospital – Neurosurgery",
       "sourceCategory": "National",
       "sourceWebsite": "https://controversiesinneurosurgery.com/",
       "notes": "Organisers: The Royal Melbourne Hospital and The University of Melbourne; listed on the NSA events page. 18 Nov 9:00 – 20 Nov 17:30. Includes a full launch day of the International Acoustic Consortium on 18 November."
@@ -2533,6 +2556,7 @@
       "subspecialty": null,
       "location": "FACISB – Faculdade de Ciências da Saúde de Barretos, Barretos (SP), Brazil",
       "sourceName": "Brazilian Society of Neurosurgery (SBN)",
+      "organiser": "São Paulo State Neurosurgery Society (SONESP)",
       "sourceCategory": "National",
       "sourceWebsite": "https://www.neurinho.com/",
       "notes": "Organiser: SONESP (São Paulo State Neurosurgery Society); listed among the SBN-supported events. Original title: 12º NEURINHO – SONESP – Encontro de Neurocirurgiões Jovens do Estado de São Paulo, 8º Congresso Brasileiro de Abordagens Neurocirúrgicas."
@@ -2547,6 +2571,7 @@
       "subspecialty": "Spine surgery",
       "location": "Conference Center \"Karolos Papoulias\" (lectures) and Laboratory of Microsurgery, Department of Orthopaedics and Traumatology (practical sessions), Medical School, University of Ioannina, Greece",
       "sourceName": "Spine Society of Europe (EUROSPINE)",
+      "organiser": "University of Ioannina",
       "sourceCategory": "International",
       "sourceWebsite": "https://spineioannina2026.concopco.com/",
       "notes": "University of Ioannina course (directors Ioannis D. Gelalis, Sotirios L. Papastefanou, Efthimios Samoladas); listed on the EUROSPINE, SFNC and DGNC calendars. For senior orthopaedic and neurosurgery residents and junior spine fellows; hands-on on full spine anatomical specimens, 1:2 expert-to-participant ratio. Secretariat: dnikolopoulou@concopco.com."
@@ -2673,6 +2698,7 @@
       "subspecialty": "Functional/movement disorders",
       "location": "Aula Magna del Rettorato, Università degli Studi di Siena, Via Banchi di Sotto 55, 53100 Siena, Italy",
       "sourceName": "Italian Society of Neurosurgery (SINch)",
+      "organiser": "International Neuromodulation Society (INS) – Italian Chapter",
       "sourceCategory": "National",
       "sourceWebsite": "https://fimo.biz/index.php/eventi/240-convegno-nazionale-capitolo-italiano-ins-2026",
       "notes": "Original title: Congresso Nazionale di Neurostimolazione – Capitolo Italiano INS 2026. Scientific committee incl. Massimo Innamorato, Andrea Landi, Angelo Lavano. Paid registration. Listed on the SINch calendar."
@@ -2715,6 +2741,7 @@
       "subspecialty": "Neuroendoscopy, Skull base surgery",
       "location": "Part I: Hotel Zenit Budapest Palace, Apáczai Csere János u. 7, 1052 Budapest; Part II: Debrecen, Hungary",
       "sourceName": "European Association of Neurosurgical Societies (EANS)",
+      "organiser": "ENDOMIN College (Zurich)",
       "sourceCategory": "International",
       "sourceWebsite": "https://endomin-college.com/event/hands-on-dissection-course-minimally-invasive-neurosurgery/",
       "notes": "Organiser: ENDOMIN College (Nikolai Hopf, Robert Reisch); listed on the EANS calendar; approved by the WFNS Neuroendoscopy Committee. Part I (6 Dec, Budapest): lectures. Part II (Debrecen): hands-on dissection on fresh human specimens plus live surgery from the University Hospital Debrecen. Fees: Part 1+2 €2,595 (incl. hotels 5–9 Dec, transport, meals); Part I only €400."
@@ -2855,6 +2882,7 @@
       "subspecialty": null,
       "location": "Berlin, Germany",
       "sourceName": "German Society of Neurosurgery (DGNC)",
+      "organiser": "German Society for Neurointensive and Emergency Medicine (DGNI)",
       "sourceCategory": "National",
       "sourceWebsite": "https://anim.de/",
       "notes": "Original title: Arbeitstagung NeuroIntensivMedizin ANIM 2027 – 44. Jahrestagung der Deutschen Gesellschaft für Neurointensiv- und Notfallmedizin (DGNI) und der Deutschen Schlaganfall-Gesellschaft (DSG). Congress president Prof. Dr. Thomas Westermaier. Listed on the DGNC calendar. Language German."
@@ -2869,6 +2897,7 @@
       "subspecialty": "Vascular neurosurgery",
       "location": "University of Zurich Irchel, Building Y23 – Room F32, Winterthurerstrasse 190, 8057 Zürich, Switzerland",
       "sourceName": "European Association of Neurosurgical Societies (EANS)",
+      "organiser": "Zurich Microsurgery Courses (University Hospital Zurich)",
       "sourceCategory": "International",
       "sourceWebsite": "https://www.usz.ch/en/event/zurich-microsurgery-courses-2027/",
       "notes": "Course 1 of 6 in 2027 (winter: 21–22, 25–26, 28–29 Jan; summer: 10–11, 14–15, 17–18 Jun). Organiser: Department of Neurosurgery, University Hospital Zurich (course directors Giuseppe Esposito, Luca Regli); listed on the EANS calendar. 08:00–18:00. Basic microsurgical techniques, microsutures and microanastomoses on a placenta model. 16 credits (SGNC and other Swiss societies)."
@@ -2883,6 +2912,7 @@
       "subspecialty": "Vascular neurosurgery",
       "location": "University of Zurich Irchel, Building Y23 – Room F32, Winterthurerstrasse 190, 8057 Zürich, Switzerland",
       "sourceName": "European Association of Neurosurgical Societies (EANS)",
+      "organiser": "Zurich Microsurgery Courses (University Hospital Zurich)",
       "sourceCategory": "International",
       "sourceWebsite": "https://www.usz.ch/en/event/zurich-microsurgery-courses-2027/",
       "notes": "Course 2 of 6 in 2027 (winter: 21–22, 25–26, 28–29 Jan; summer: 10–11, 14–15, 17–18 Jun). Organiser: Department of Neurosurgery, University Hospital Zurich (course directors Giuseppe Esposito, Luca Regli); listed on the EANS calendar. 08:00–18:00. Basic microsurgical techniques, microsutures and microanastomoses on a placenta model. 16 credits (SGNC and other Swiss societies)."
@@ -2897,6 +2927,7 @@
       "subspecialty": "Vascular neurosurgery",
       "location": "University of Zurich Irchel, Building Y23 – Room F32, Winterthurerstrasse 190, 8057 Zürich, Switzerland",
       "sourceName": "European Association of Neurosurgical Societies (EANS)",
+      "organiser": "Zurich Microsurgery Courses (University Hospital Zurich)",
       "sourceCategory": "International",
       "sourceWebsite": "https://www.usz.ch/en/event/zurich-microsurgery-courses-2027/",
       "notes": "Course 3 of 6 in 2027 (winter: 21–22, 25–26, 28–29 Jan; summer: 10–11, 14–15, 17–18 Jun). Organiser: Department of Neurosurgery, University Hospital Zurich (course directors Giuseppe Esposito, Luca Regli); listed on the EANS calendar. 08:00–18:00. Basic microsurgical techniques, microsutures and microanastomoses on a placenta model. 16 credits (SGNC and other Swiss societies)."
@@ -2953,6 +2984,7 @@
       "subspecialty": "Skull base surgery, Neuroendoscopy",
       "location": "Hospital de la Santa Creu i Sant Pau (Carrer de Sant Antoni Maria Claret 167, Barcelona) and Hospital Universitari de Bellvitge (Feixa Llarga s/n, L’Hospitalet de Llobregat), Spain",
       "sourceName": "Spanish Society of Neurosurgery (SENEC)",
+      "organiser": "Hospital de la Santa Creu i Sant Pau (Barcelona)",
       "sourceCategory": "National",
       "sourceWebsite": "https://senec.es/images/site/eventos/2026/Programa.pdf",
       "notes": "Organisers: Hospital de la Santa Creu i Sant Pau and Hospital Universitari de Bellvitge (7th cycle, 1st course); scientific endorsement of SENEC. Dissection in pairs (neurosurgeon/ENT/maxillofacial) plus 2 live surgeries. For ENT, neurosurgery and maxillofacial residents and specialists; limited places. Original title: Skull Base Week – Cursos teórico-prácticos de base de cráneo y cirugías en vivo."
@@ -3256,6 +3288,7 @@
       "subspecialty": "Vascular neurosurgery",
       "location": "University of Zurich Irchel, Building Y23 – Room F32, Winterthurerstrasse 190, 8057 Zürich, Switzerland",
       "sourceName": "European Association of Neurosurgical Societies (EANS)",
+      "organiser": "Zurich Microsurgery Courses (University Hospital Zurich)",
       "sourceCategory": "International",
       "sourceWebsite": "https://www.usz.ch/en/event/zurich-microsurgery-courses-2027/",
       "notes": "Course 4 of 6 in 2027 (winter: 21–22, 25–26, 28–29 Jan; summer: 10–11, 14–15, 17–18 Jun). Organiser: Department of Neurosurgery, University Hospital Zurich (course directors Giuseppe Esposito, Luca Regli); listed on the EANS calendar. 08:00–18:00. Basic microsurgical techniques, microsutures and microanastomoses on a placenta model. 16 credits (SGNC and other Swiss societies)."
@@ -3270,6 +3303,7 @@
       "subspecialty": "Vascular neurosurgery",
       "location": "University of Zurich Irchel, Building Y23 – Room F32, Winterthurerstrasse 190, 8057 Zürich, Switzerland",
       "sourceName": "European Association of Neurosurgical Societies (EANS)",
+      "organiser": "Zurich Microsurgery Courses (University Hospital Zurich)",
       "sourceCategory": "International",
       "sourceWebsite": "https://www.usz.ch/en/event/zurich-microsurgery-courses-2027/",
       "notes": "Course 5 of 6 in 2027 (winter: 21–22, 25–26, 28–29 Jan; summer: 10–11, 14–15, 17–18 Jun). Organiser: Department of Neurosurgery, University Hospital Zurich (course directors Giuseppe Esposito, Luca Regli); listed on the EANS calendar. 08:00–18:00. Basic microsurgical techniques, microsutures and microanastomoses on a placenta model. 16 credits (SGNC and other Swiss societies)."
@@ -3284,6 +3318,7 @@
       "subspecialty": "Vascular neurosurgery",
       "location": "University of Zurich Irchel, Building Y23 – Room F32, Winterthurerstrasse 190, 8057 Zürich, Switzerland",
       "sourceName": "European Association of Neurosurgical Societies (EANS)",
+      "organiser": "Zurich Microsurgery Courses (University Hospital Zurich)",
       "sourceCategory": "International",
       "sourceWebsite": "https://www.usz.ch/en/event/zurich-microsurgery-courses-2027/",
       "notes": "Course 6 of 6 in 2027 (winter: 21–22, 25–26, 28–29 Jan; summer: 10–11, 14–15, 17–18 Jun). Organiser: Department of Neurosurgery, University Hospital Zurich (course directors Giuseppe Esposito, Luca Regli); listed on the EANS calendar. 08:00–18:00. Basic microsurgical techniques, microsutures and microanastomoses on a placenta model. 16 credits (SGNC and other Swiss societies)."
@@ -3314,6 +3349,7 @@
       "subspecialty": "Vascular neurosurgery, Interventional Neuroradiology & Stroke",
       "location": "Singapore",
       "sourceName": "World Federation of Interventional and Therapeutic Neuroradiology (WFITN)",
+      "organiser": "Society of NeuroVascular Intervention and Surgery (SNVIS), Singapore",
       "sourceCategory": "International",
       "sourceWebsite": "https://www.snvis.sg/",
       "notes": "Organiser: Society of NeuroVascular Intervention and Surgery (Singapore); listed on the WFITN events page. Theme: \"Uniting Minds, Bridging Knowledge, Advancing Stroke Care\". Organising chairperson A/Prof (Adj) Chia Ghim Song."
@@ -3387,6 +3423,7 @@
       "subspecialty": "Spine surgery",
       "location": "Vrnjačka Banja, Serbia",
       "sourceName": "German Society of Neurosurgery (DGNC)",
+      "organiser": "Serbian Neurosurgical Society (UNHS)",
       "sourceCategory": "National",
       "sourceWebsite": "https://snssspine2027.talkb2b.net/",
       "notes": "Organiser: Serbian Neurosurgical Society (SNSS); joint meeting with the DGNC (listed on the DGNC joint meetings page)."
@@ -3473,6 +3510,7 @@
       "subspecialty": null,
       "location": "Kongresszentrum Düsseldorf, Düsseldorf, Germany",
       "sourceName": "German Society of Neurosurgery (DGNC)",
+      "organiser": "German Society for Neurointensive and Emergency Medicine (DGNI)",
       "sourceCategory": "National",
       "sourceWebsite": "https://anim.de/allgemeine-informationen/ausblick",
       "notes": "Neurointensive care meeting: joint meeting of ANIM and EuroNeuro, hosted by Dr. Rainer Kram, Prof. Kerim Beseoglu and Prof. Fabio Taccone. Symposium proposals due 23 Nov 2026. Listed on the DGNC calendar."
@@ -3516,6 +3554,7 @@
       "subspecialty": "Neuro-oncology",
       "location": "Anantara Jewel Bagh Hotel, Jaipur, Rajasthan, India",
       "sourceName": "Indian Society of Neuro-Oncology (ISNO)",
+      "organiser": "Asian Society for Neuro-Oncology (ASNO)",
       "sourceCategory": "Subspecialty",
       "sourceWebsite": "https://www.asno2027.com/",
       "notes": "Organised by the Asian Society for Neuro-Oncology and the Indian Society of Neuro-Oncology. Congress president and organising chairman: Tejpal Gupta (Tata Memorial Centre, Mumbai); ASNO president Rakesh Jalali. Theme: \"Unity in Diversity\"."
@@ -3530,6 +3569,7 @@
       "subspecialty": "Spine surgery",
       "location": "Copenhagen, Denmark",
       "sourceName": "French Society of Spine Surgery (SFCR)",
+      "organiser": "Scoliosis Research Society (SRS)",
       "sourceCategory": "Subspecialty",
       "sourceWebsite": "https://www.srs.org/SRS-Events/34th-International-Meeting-on-Advanced-Spine-Techniques",
       "notes": "Organiser: Scoliosis Research Society (SRS); listed on the SFCR agenda."
@@ -3559,6 +3599,7 @@
       "subspecialty": "Spine surgery",
       "location": "Naples, Italy",
       "sourceName": "French Society of Spine Surgery (SFCR)",
+      "organiser": "European Society of Unilateral Biportal Endoscopy (ESUBE)",
       "sourceCategory": "Subspecialty",
       "sourceWebsite": "https://esube.org/3rd-ube-masterclass/",
       "notes": "Organiser: European Society of Unilateral Biportal Endoscopy (ESUBE; chairman François Lechanoine); listed on the SFCR agenda. 50+ international faculty; lectures, hands-on training (30+ endoscopic simulation stations, 6+ hours per attendee), live surgery and on-stage demonstrations. Registration: https://www.planifyevents.it/event/iii-esube-masterclass"
@@ -3587,6 +3628,7 @@
       "subspecialty": "Spine surgery",
       "location": "Yokohama, Japan",
       "sourceName": "French Society of Spine Surgery (SFCR)",
+      "organiser": "AO Spine (AO Foundation)",
       "sourceCategory": "Subspecialty",
       "sourceWebsite": "https://globalspinecongress.org/",
       "notes": "Organiser: AO Spine; listed on the SFCR agenda."
@@ -3756,6 +3798,7 @@
       "subspecialty": "Skull base surgery",
       "location": "Manchester Surgical Skills and Simulation Centre, University of Manchester, Manchester, UK",
       "sourceName": "British Skull Base Society (BSBS)",
+      "organiser": "The Otology and Skull Base Trust Fund",
       "sourceCategory": "Subspecialty",
       "sourceWebsite": "https://skullbasesurgery.co.uk/",
       "notes": "Five-day international dissection course in 360-degree (anterior, central and lateral) skull base surgery on fresh frozen specimens, for senior registrars, specialist doctors and consultants. Faculty from the Manchester Skull Base Unit; organiser: The Otology and Skull Base Trust Fund (course director Simon Lloyd, per BSBS). 13 dissection stations: £2,800 single delegate, £1,800 per surgeon for an ENT/neurosurgery team sharing a specimen; 6 observer places at £850. Contact: nicki@earandhearing.co.uk, +44 1625 537486. Listed in BSBS news (https://skullbase.co.uk/blogs/news/manchester-skull-base-surgery-course)."
@@ -3784,6 +3827,7 @@
       "subspecialty": "Radiosurgery",
       "location": "UPMC Center for Image-Guided Neurosurgery, Pittsburgh, PA, USA (online with optional in-person days)",
       "sourceName": "Leksell Gamma Knife Society (LGKS)",
+      "organiser": "University of Pittsburgh – Department of Neurological Surgery",
       "sourceCategory": "Subspecialty",
       "sourceWebsite": "https://www.neurosurgery.pitt.edu/training/principles-practice-gamma-knife-radiosurgery",
       "notes": "Seven-day online course with an optional two-day in-person part, by the University of Pittsburgh Department of Neurological Surgery; for neurosurgeons, radiation oncologists, medical physicists, fellows and residents. Tuition $7,000. Listed on the LGKS training courses page."
@@ -3812,6 +3856,7 @@
       "subspecialty": "Spine surgery",
       "location": "East Midlands Conference Centre, Nottingham, UK",
       "sourceName": "British Association of Spinal Surgeons (BASS)",
+      "organiser": "British Scoliosis Society (BSS)",
       "sourceCategory": "Subspecialty",
       "sourceWebsite": "https://britscoliosis.org.uk/BSS2026/",
       "notes": "Conference and exhibition of the British Scoliosis Society; listed on the BASS events page. Wednesday 18 Nov: educational day sessions (consultants, fellows, senior trainees), an AHP and nurses day, and a conservative care programme. Registration open."
@@ -3826,6 +3871,7 @@
       "subspecialty": "Radiosurgery",
       "location": "Na Homolce Hospital, Prague, Czech Republic",
       "sourceName": "Leksell Gamma Knife Society (LGKS)",
+      "organiser": "Na Homolce Hospital (Prague)",
       "sourceCategory": "Subspecialty",
       "sourceWebsite": "https://www.lgksociety.com/events/lgk-training-courses-1",
       "notes": "In-person introductory course for Leksell Gamma Knife Perfexion, Icon and Esprit; for neurosurgeons, radiation oncologists, neurologists, neuroradiologists, medical physicists and radiographers. Details via the Elekta Care community. Listed on the LGKS training courses page."
@@ -3854,6 +3900,7 @@
       "subspecialty": "Spine surgery",
       "location": "Manabi-no-Yakata Rose Com (Fukuyama Lifelong Learning Plaza), Fukuyama, Hiroshima",
       "sourceName": "Neurospinal Society of Japan (NSJ)",
+      "organiser": "Japanese Society of Minimally Invasive and Endoscopic Spinal Neurosurgery",
       "sourceCategory": "Subspecialty",
       "sourceWebsite": "https://www.nsj-official.jp/members/domestic/index.html",
       "notes": "Original title: 第16回日本低侵襲・内視鏡脊髄神経外科学会. President: Tatsuya Ohtonari (Spine and Spinal Cord Surgery, Ota Memorial Hospital). Website and theme not yet published. Listed on the NSJ domestic meetings page."
@@ -3868,6 +3915,7 @@
       "subspecialty": "Radiosurgery",
       "location": "Meliá Granada Hotel, Granada, Spain",
       "sourceName": "Leksell Gamma Knife Society (LGKS)",
+      "organiser": "European Leksell Gamma Knife Society (ELGKS)",
       "sourceCategory": "Subspecialty",
       "sourceWebsite": "https://egksociety.org/",
       "notes": "Organiser: European Leksell Gamma Knife Society (president Antonio Nicolato); listed on the LGKS congresses page. Topics include brain metastases, functional radiosurgery, AI and treatment planning, fractionation; joint ELGKS–EANS session."
@@ -3896,6 +3944,7 @@
       "subspecialty": "Functional/movement disorders",
       "location": "TKP Garden City PREMIUM Sendai Nishiguchi, Hall 5B, Sendai",
       "sourceName": "Japanese Society for Stereotactic and Functional Neurosurgery",
+      "organiser": "Japan Society for Transcranial Focused Ultrasound Therapy",
       "sourceCategory": "Subspecialty",
       "sourceWebsite": "https://www.uproses.co.jp/fus/2026/",
       "notes": "Hosted by the Department of Neurosurgery, NHO Miyagi Hospital. Theme: \"The path to the spread and standardisation of focused ultrasound therapy\"; for neurosurgeons, nurses, other medical staff and industry. Registration 2 Nov–5 Dec 2026: members ¥5,000, non-members ¥6,000. Listed on the JSSFN home page."
@@ -3952,6 +4001,7 @@
       "subspecialty": "Radiosurgery",
       "location": "Baptist Health Miami Gamma Knife Center, Miami, FL, USA",
       "sourceName": "Leksell Gamma Knife Society (LGKS)",
+      "organiser": "Miami Cancer Institute",
       "sourceCategory": "Subspecialty",
       "sourceWebsite": "https://cmeonline.baptisthealth.net/gammaknife",
       "notes": "Organised by the Miami Cancer Institute Department of Radiation Oncology, Miami Neuroscience Institute and FIU Herbert Wertheim College of Medicine. In person; fee $5,000. Listed on the LGKS training courses page."
@@ -3966,6 +4016,7 @@
       "subspecialty": "Interventional Neuroradiology & Stroke",
       "location": "COEX Magok Convention Center, Seoul, South Korea",
       "sourceName": "Japanese Society for Neuroendovascular Therapy (JSNET)",
+      "organiser": "Korean Society of Interventional Neuroradiology (KSIN)",
       "sourceCategory": "Subspecialty",
       "sourceWebsite": "https://kcni.kr/",
       "notes": "Korean Congress of Neurointervention with the Korean Society of Interventional Neuroradiology. President: Hae Woong Jeong; organising chairman: Dong Joon Kim. Pre-registration deadline 30 Nov 2026. Listed on the JSNET calendar."
@@ -3980,6 +4031,7 @@
       "subspecialty": "Neuroendoscopy, Skull base surgery",
       "location": "Clinical Anatomy Lab, Chiba University Graduate School of Medicine, Chiba",
       "sourceName": "Japanese Society for Neuroendoscopy (JSNE)",
+      "organiser": "Chiba University – Department of Neurosurgery",
       "sourceCategory": "Subspecialty",
       "sourceWebsite": "https://www.ho.chiba-u.ac.jp/dept/neurosurgery/news/news_20250123-2-2-2-2/",
       "notes": "JSNE-accredited course, organised by the Department of Neurosurgery, Chiba University (representative Yoshinori Higuchi; adviser Naokatsu Saeki) with the anatomy and ENT departments. Ventriculoscopy and endoscopic haematoma evacuation, endoscopic endonasal surgery and transcranial keyhole approaches, plus model training; for neurosurgeons, ENT and skull base surgeons. Both days required; places very limited. Application form by email from the department secretariat (Chiba University Neurosurgery, tel. +81 43-226-2158)."
@@ -3994,6 +4046,7 @@
       "subspecialty": "Skull base surgery, Neuroendoscopy",
       "location": "Anatomy Dissection Room, First Building, Tokyo Medical University, 6-1-1 Shinjuku, Shinjuku-ku, Tokyo",
       "sourceName": "Japanese Society for Neuroendoscopy (JSNE)",
+      "organiser": "Japanese Society for Hypothalamic and Pituitary Tumors (JSHPT)",
       "sourceCategory": "Subspecialty",
       "sourceWebsite": "https://www.pw-co.jp/37jshpt2027/hos.html",
       "notes": "Held with the 37th Annual Meeting of the Japanese Society for Hypothalamic and Pituitary Tumors (JSHPT); organised by the Department of Hypothalamic and Pituitary Surgery, Toranomon Hospital. 9:00–18:00. Six cadavers: endoscopic and microscopic transsphenoidal approach, endonasal skull base approaches, nasoseptal flap. 10 hands-on places (¥80,000) and 15 observers (¥5,000); applications by email 14 Oct–13 Nov 2026, lottery if oversubscribed; JSHPT members only. Listed by JSNE as an accredited course."
@@ -4065,6 +4118,7 @@
       "subspecialty": "Peripheral nerve surgery",
       "location": "JW Marriott Miami Turnberry, Aventura, FL, USA",
       "sourceName": "AANS/CNS Section on Disorders of the Spine & Peripheral Nerves",
+      "organiser": "American Society for Peripheral Nerve (ASPN)",
       "sourceCategory": "Subspecialty",
       "sourceWebsite": "https://meeting.peripheralnerve.org/",
       "notes": "Multispecialty meeting for hand surgery, peripheral nerve and neural regeneration, and microneurovascular surgery and complex reconstruction. Listed on the DSPN upcoming peripheral nerve courses page. Not to be confused with the American Society of Pediatric Neurosurgeons (also ASPN)."
@@ -4109,9 +4163,10 @@
       "subspecialty": "Skull base surgery, Neuro-oncology",
       "location": "Nara Prefectural Convention Center, Nara",
       "sourceName": "Japanese Society for Neuroendoscopy (JSNE)",
+      "organiser": "Japanese Society for Hypothalamic and Pituitary Tumors (JSHPT)",
       "sourceCategory": "Subspecialty",
       "sourceWebsite": "https://www.pw-co.jp/37jshpt2027/outline.html",
-      "notes": "President: Yutaka Takahashi (Diabetes and Endocrinology, Nara Medical University); vice-president Hiroshi Nishioka (Hypothalamic and Pituitary Surgery, Toranomon Hospital). Theme: \"Science and Art in the Care of Hypothalamic-Pituitary Disease\". Found through the hands-on seminar listed by JSNE; JSHPT is not in the source list."
+      "notes": "President: Yutaka Takahashi (Diabetes and Endocrinology, Nara Medical University); vice-president Hiroshi Nishioka (Hypothalamic and Pituitary Surgery, Toranomon Hospital). Theme: \"Science and Art in the Care of Hypothalamic-Pituitary Disease\". Found through the hands-on seminar listed by JSNE."
     },
     {
       "id": "sebac-vascular-training-course-2027",
@@ -4504,9 +4559,10 @@
       "subspecialty": "Interventional Neuroradiology & Stroke",
       "location": "Palais du Pharo Congress Center, Marseille, France",
       "sourceName": "LINNC (Live Interventional NeuroRadiology & NeuroSurgery Course)",
+      "organiser": "European Society of Minimally Invasive Neurological Therapy (ESMINT)",
       "sourceCategory": "Course company",
       "sourceWebsite": "https://www.esmint.eu/congress/",
-      "notes": "Organiser: ESMINT (not in the source list); listed on the LINNC congresses page. For neuroradiologists, neurosurgeons and neurologists working in neurointervention."
+      "notes": "Organiser: ESMINT; listed on the LINNC congresses page. For neuroradiologists, neurosurgeons and neurologists working in neurointervention."
     },
     {
       "id": "barrow-spetzler-microneurosurgery-course-2027",
@@ -4827,6 +4883,7 @@
       "subspecialty": "Spine surgery",
       "location": "Cartagena, Colombia",
       "sourceName": "Colombian Association of Neurosurgery (ACNCx)",
+      "organiser": "Ibero-Latin American Spine Society (SILACO)",
       "sourceCategory": "National",
       "sourceWebsite": "https://www.acncx.org/curso-internacional-de-cirugia-de-columna-2027/",
       "notes": "Joint event of the Colombian orthopaedic society (SCCOT), the Colombian spine society (SOCCOL), the Ibero-Latin American spine society (SILACO) and the Colombian Association of Neurosurgery. Details in the banner on the page. Spanish."
@@ -4913,6 +4970,7 @@
       "subspecialty": "Skull base surgery",
       "location": "Palazzo Trecchi, Via Sigismondo Trecchi 20, 26100 Cremona, Italy",
       "sourceName": "Ecuadorian Society of Neurosurgery (SENC)",
+      "organiser": "Yaşargil Microneurosurgery Academy",
       "sourceCategory": "National",
       "sourceWebsite": "https://yasargilcongress.org/",
       "notes": "Two-day masterclass on cavernous sinus, transcavernous, perioptic, petroclival and jugular foramen microsurgical approaches. Course director: A. Fioravanti (Cremona Neurosurgical Academy). Contact: secretariat@yasargilcongress.org. Listed on the Ecuadorian Society of Neurosurgery events page; dates confirmed on the official congress site."
@@ -4928,6 +4986,7 @@
       "subspecialty": "Vascular neurosurgery, Skull base surgery",
       "location": "Cremona, Italy",
       "sourceName": "Ecuadorian Society of Neurosurgery (SENC)",
+      "organiser": "Yaşargil Microneurosurgery Academy",
       "sourceCategory": "National",
       "sourceWebsite": "https://yasargilcongress.org/",
       "notes": "Three-day congress, preceded by the 6th Skull Base Masterclass (25–26 May). Contact: secretariat@yasargilcongress.org. Listed on the Ecuadorian Society of Neurosurgery events page; dates confirmed on the official congress site."
@@ -4998,6 +5057,7 @@
       "subspecialty": "Vascular neurosurgery",
       "location": "Moscadaver training centre, Leningradsky prospekt 80 k17, Moscow, Russia",
       "sourceName": "Association of Neurosurgeons of Russia (АНР)",
+      "organiser": "Krylov School of Fundamental Neurosurgery",
       "sourceCategory": "National",
       "sourceWebsite": "https://schoolneuro.ru/course06111126",
       "notes": "Three-day continuing-education course with lectures and practice on bypass and revascularization techniques. Director: Academician V.V. Krylov. Fee 110,000 RUB. Russian. Listed on the Association of Neurosurgeons of Russia events page."
@@ -5026,6 +5086,7 @@
       "subspecialty": "Spine surgery",
       "location": "Online",
       "sourceName": "Swiss Society of Neurosurgery (SGNC/SSNC)",
+      "organiser": "Swiss Young Spine Surgeons (SYSS)",
       "sourceCategory": "National",
       "sourceWebsite": "https://www.swissneurosurgery.ch/fileadmin/user_upload/Dokumente/Events/syss_webinar_10.11.2026.pdf",
       "notes": "Swiss Young Spine Surgeons webinar. Listed on the Swiss Society of Neurosurgery calendar."
@@ -5040,6 +5101,7 @@
       "subspecialty": "Functional/movement disorders",
       "location": "St. Gallen, Switzerland",
       "sourceName": "Swiss Society of Neurosurgery (SGNC/SSNC)",
+      "organiser": "HOCH Health Ostschweiz – Kantonsspital St. Gallen",
       "sourceCategory": "National",
       "sourceWebsite": "https://www.h-och.ch/ueber-uns/veranstaltungen/neuromodulation-fortbildung-2026-11-11/",
       "notes": "Local continuing-education event. Listed on the Swiss Society of Neurosurgery calendar."
@@ -5068,6 +5130,7 @@
       "subspecialty": "Spine surgery",
       "location": "9F Auditorium, Catholic University of Korea Daejeon St. Mary's Hospital, Daejeon, South Korea",
       "sourceName": "Korean Spinal Neurosurgery Society (KSNS)",
+      "organiser": "Korean Spinal Osteoporosis Research Society",
       "sourceCategory": "Subspecialty",
       "sourceWebsite": "http://neurospine.or.kr/event/view.php?number=145",
       "notes": "Saturday course 12:30–17:15 (date from the programme poster; the list shows 13 Nov): GLP-1 and bone health, P-CAB, Kummell's disease, case discussions. 150 places; fee 20,000 KRW (residents free). Korean."
@@ -5096,6 +5159,7 @@
       "subspecialty": "Spine surgery",
       "location": "Westmanska Palatset, Holländaregatan 17, Stockholm, Sweden",
       "sourceName": "Swedish Neurosurgical Society",
+      "organiser": "Swedish Society of Spine Surgeons (4S)",
       "sourceCategory": "National",
       "sourceWebsite": "https://www.4s.nu/copy-of-styrelse2/",
       "notes": "Thursday: free papers; Friday: scientific programme with invited international speakers and the annual meeting. Fee 2,000 SEK. Registration closed on 20 October 2026. Listed by the Swedish Neurosurgical Society."
@@ -5166,6 +5230,7 @@
       "subspecialty": "Vascular neurosurgery",
       "location": "Moscow, Russia",
       "sourceName": "Association of Neurosurgeons of Russia (АНР)",
+      "organiser": "Krylov School of Fundamental Neurosurgery",
       "sourceCategory": "National",
       "sourceWebsite": "https://schoolneuro.ru/course24261126",
       "notes": "Three-day course: lectures on approaches and microsurgical anatomy, live transmission of aneurysm clipping and practical sessions. Director: Academician V.V. Krylov. Fee 150,000 RUB. Russian. Listed on the Association of Neurosurgeons of Russia events page."
@@ -5208,6 +5273,7 @@
       "subspecialty": "Spine surgery",
       "location": "Songdo ConvensiA, Incheon, South Korea",
       "sourceName": "Korean Spinal Neurosurgery Society (KSNS)",
+      "organiser": "Korean Minimally Invasive Spine Surgery Society (KOMISS)",
       "sourceCategory": "Subspecialty",
       "sourceWebsite": "https://spinoscopy.com/about/overview",
       "notes": "Hosted by the Korean Minimally Invasive Spine Surgery Society (KOMISS). English. Abstract and early-registration deadlines have passed. Followed by a cadaver workshop on 29 Nov."
@@ -5236,6 +5302,7 @@
       "subspecialty": null,
       "location": "Soonchunhyang University Bucheon Hospital, Bucheon, South Korea",
       "sourceName": "Korean Society of CerebroVascular Surgery (KSCVS)",
+      "organiser": "Soonchunhyang University – Neurosurgery",
       "sourceCategory": "Subspecialty",
       "sourceWebsite": "https://www.kscvs.org/kinbbs/index.kin?bbs_mode=view&f_wbcode=board_notice&f_master_idx=990",
       "notes": "Basic neuroanatomy lectures for young doctors, nurses and students. Fee 60,000 KRW for doctors (students free). Korean."
@@ -5250,6 +5317,7 @@
       "subspecialty": "Spine surgery",
       "location": "Catholic International Bioskills Education Center, Seoul, South Korea",
       "sourceName": "Korean Spinal Neurosurgery Society (KSNS)",
+      "organiser": "Korean Minimally Invasive Spine Surgery Society (KOMISS)",
       "sourceCategory": "Subspecialty",
       "sourceWebsite": "https://spinoscopy.com/program/cadaver",
       "notes": "Hands-on spine endoscopy cadaver workshop after the KOMISS International Symposium / World Spinoscopy Congress. English."
@@ -5278,6 +5346,7 @@
       "subspecialty": null,
       "location": "Inselspital, Bern, Switzerland",
       "sourceName": "Swiss Society of Neurosurgery (SGNC/SSNC)",
+      "organiser": "Inselspital, Bern University Hospital",
       "sourceCategory": "National",
       "sourceWebsite": "https://neurochirurgie.insel.ch/veranstaltungen/detail/adventssymposium-2026-160",
       "notes": "Afternoon symposium (14:00–17:30) of the University Neurocentre, Inselspital Bern. Listed on the Swiss Society of Neurosurgery calendar."
@@ -5320,6 +5389,7 @@
       "subspecialty": "Vascular neurosurgery",
       "location": "Moscow, Russia",
       "sourceName": "Association of Neurosurgeons of Russia (АНР)",
+      "organiser": "Krylov School of Fundamental Neurosurgery",
       "sourceCategory": "National",
       "sourceWebsite": "https://schoolneuro.ru/course08091226",
       "notes": "Two-day continuing-education course. Fee 48,000 RUB. Russian. Listed on the Association of Neurosurgeons of Russia events page."
@@ -5362,6 +5432,7 @@
       "subspecialty": "Spine surgery",
       "location": "Anna Seiler Haus, Inselspital, Bern, Switzerland",
       "sourceName": "Swiss Society of Neurosurgery (SGNC/SSNC)",
+      "organiser": "Swiss Society for Spinal Surgery (SGS)",
       "sourceCategory": "National",
       "sourceWebsite": "https://www.swissneurosurgery.ch/fileadmin/user_upload/Dokumente/Events/sgs_winter_meeting_2027.pdf",
       "notes": "One-day meeting (09:00–15:30) with general assembly and new members' presentations. Contact: office@spinesociety.ch. Listed on the Swiss Society of Neurosurgery calendar."
@@ -5390,6 +5461,7 @@
       "subspecialty": "Neuroendoscopy",
       "location": "Centro di Biotecnologie, AORN Antonio Cardarelli, Naples, Italy",
       "sourceName": "Swiss Society of Neurosurgery (SGNC/SSNC)",
+      "organiser": "International Federation of Neuroendoscopy (IFNE)",
       "sourceCategory": "National",
       "sourceWebsite": "https://ifneworkshop.org/",
       "notes": "Five-day hands-on neuroendoscopy workshop of the International Federation of Neuroendoscopy with the Japanese, Latin American, Indian and Chinese neuroendoscopy societies; 44 trainees at 22 stations. Listed on the Swiss Society of Neurosurgery calendar."
@@ -5404,6 +5476,7 @@
       "subspecialty": "Spine surgery",
       "location": "Zürich, Switzerland",
       "sourceName": "Swiss Society of Neurosurgery (SGNC/SSNC)",
+      "organiser": "EndoSpine Academy (Zurich)",
       "sourceCategory": "National",
       "sourceWebsite": "https://www.endospine-academy.com/basic-course-2027",
       "notes": "Endoscopic spine surgery course; admission by application. Dates from the Swiss Society of Neurosurgery calendar; programme PDF there."
@@ -5418,6 +5491,7 @@
       "subspecialty": "Spine surgery",
       "location": "Zürich, Switzerland",
       "sourceName": "Swiss Society of Neurosurgery (SGNC/SSNC)",
+      "organiser": "EndoSpine Academy (Zurich)",
       "sourceCategory": "National",
       "sourceWebsite": "https://www.endospine-academy.com/advanced-course-2027",
       "notes": "Advanced endoscopic spine surgery course; admission by application. Dates from the Swiss Society of Neurosurgery calendar."
@@ -5488,6 +5562,7 @@
       "subspecialty": null,
       "location": "Anna-Seiler-Haus, Inselspital, Bern, Switzerland",
       "sourceName": "Swiss Society of Neurosurgery (SGNC/SSNC)",
+      "organiser": "Inselspital, Bern University Hospital",
       "sourceCategory": "National",
       "sourceWebsite": "https://www.swissneurosurgery.ch/agenda/veranstaltungskalender/kongresse-tagungen",
       "notes": "Afternoon symposium (14:00–17:30). Listed on the Swiss Society of Neurosurgery calendar."

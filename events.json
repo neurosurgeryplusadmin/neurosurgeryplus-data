@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T00:55:19.190Z",
+  "updatedAt": "2026-12-31T11:38:04.008Z",
   "events": [
     {
       "id": "wfns-2027-world-congress",
@@ -7470,6 +7470,35 @@
       "sourceCategory": "National",
       "sourceWebsite": "https://sinch.it/eventi/neurosurgical-basics-9th-ed/",
       "notes": "Original title: Neurosurgical basics – 9° edizione. Simulation course on basic neurosurgical training for residents. Organised by the University of Ferrara, Department of Translational Medicine (Dipartimento di Medicina Traslazionale e per la Romagna), with SINch. Limited to 20 participants per day."
+    },
+    {
+      "id": "etos-4th-world-congress-2027",
+      "name": "4th Annual World Congress of the Endoscopic TransOrbital Society (ETOS)",
+      "eventType": "Conference",
+      "startDate": "2027-12-02",
+      "endDate": "2027-12-03",
+      "country": "United States",
+      "subspecialty": "Skull base surgery",
+      "location": "Mount Sinai Hospital, New York, NY, USA",
+      "sourceName": "Endoscopic TransOrbital Society (ETOS)",
+      "sourceCategory": "International",
+      "sourceWebsite": "https://www.endo-orbit.com/courses",
+      "notes": "Save the date announced by ETOS (December 2026); followed by the Mount Sinai Endoscopic Transorbital Cadaver Dissection Course on 4 December 2027. More details to come."
+    },
+    {
+      "id": "mount-sinai-transorbital-cadaver-course-2027",
+      "name": "Mount Sinai Endoscopic Transorbital Cadaver Dissection Course",
+      "eventType": "Cadaver-dissection lab",
+      "startDate": "2027-12-04",
+      "endDate": "2027-12-04",
+      "country": "United States",
+      "subspecialty": "Skull base surgery",
+      "location": "Mount Sinai Hospital, New York, NY, USA",
+      "sourceName": "Endoscopic TransOrbital Society (ETOS)",
+      "organiser": "Mount Sinai Hospital",
+      "sourceCategory": "International",
+      "sourceWebsite": "https://www.endo-orbit.com/courses",
+      "notes": "Held after the 4th Annual World Congress of ETOS (2–3 December 2027). Save the date announced by ETOS (December 2026); details to come."
     }
   ]
 }
